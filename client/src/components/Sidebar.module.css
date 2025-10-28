@@ -1,0 +1,5 @@
+/* Sidebar.module.css */
+@import "~bootstrap/dist/css/bootstrap.min.css"; /* ไม่ได้รองรับการนำเข้าจากตำแหน่ง URL หรือ node_modules โดยตรง */
+
+/* ให้ใช้ import แบบ standard */
+@import url("~bootstrap/dist/css/bootstrap.min.css");

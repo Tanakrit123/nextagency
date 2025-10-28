@@ -1,0 +1,17 @@
+/*.nav-link:hover {
+  color: navy; 
+}*/
+.nav-link:hover .bi {
+  color: navy;
+}
+.nav-link:hover span {
+  color: navy;
+}
+.side {
+  height: 100%;
+}
+/*.gg {
+  position: fixed;
+}*/
+
+/* Add additional styling as needed */
